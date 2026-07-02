@@ -1,0 +1,4 @@
+selenium==4.25.0
+undetected-chromedriver==3.5.5
+python-dotenv==1.0.1
+setuptools>=70.0.0
